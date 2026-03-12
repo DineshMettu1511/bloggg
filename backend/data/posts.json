@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1773305043977,
+    "title": "HAPPY",
+    "author": "JOHN DOE",
+    "content": "I AM HAPPY TO SHARE THAT I LOVE CODING",
+    "createdAt": "2026-03-12T08:44:03.977Z",
+    "likes": 4,
+    "comments": [
+      {
+        "id": 1773305461959,
+        "author": "dinosaur",
+        "text": "bro what if there was coding when we were alive how am i supposed to hunt should i learn to code then get a permission to hunt",
+        "createdAt": "2026-03-12T08:51:01.959Z"
+      }
+    ]
+  }
+]
